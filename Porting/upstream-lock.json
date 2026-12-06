@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/replicate",
-      "reviewedVersion": "3.0.88",
+      "reviewedVersion": "3.0.91",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.replicate`, `ReplicateImageModel`, `ReplicateVideoModel`, `ReplicateProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.replicate`, `ReplicateImageModel`, `ReplicateVideoModel`, `ReplicateProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-YZ5+up/hGDVz9/eTvESggpUjDKdBF8uNPJv7QbDWBKlj6KGg8Dpg9cOk8gj/tNfe1lq+fEY2/jlERAuSpwg0pw==",
-      "sourceRef": "npm:@ai-sdk/replicate@3.0.88",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-y2YvKCIFI3qTTuFUfhDT+AZamRpCcZO1diY3p21TAjA4uJWlduk9oIsJCprn660MSr/hOZVczYxuXniH54I7pw==",
+      "sourceRef": "npm:@ai-sdk/replicate@3.0.91",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ]
 }
